@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODO</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="app__header">
+      <h1 class="app__title">TODO</h1>
+      <p class="app__subtitle">タスクを管理する</p>
+    </header>
+
+    <div class="input-area">
+      <input
+        type="text"
+        id="todoInput"
+        class="input-area__field"
+        placeholder="新しいタスクを入力..."
+        autocomplete="off"
+        maxlength="200"
+      >
+      <button id="addBtn" class="input-area__btn" aria-label="タスクを追加">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="filter-bar" role="tablist">
+      <button class="filter-bar__btn active" data-filter="all" role="tab" aria-selected="true">すべて</button>
+      <button class="filter-bar__btn" data-filter="active" role="tab" aria-selected="false">未完了</button>
+      <button class="filter-bar__btn" data-filter="completed" role="tab" aria-selected="false">完了済み</button>
+    </div>
+
+    <ul class="todo-list" id="todoList" aria-label="タスク一覧"></ul>
+
+    <footer class="footer" id="footer">
+      <span class="footer__count" id="itemCount"></span>
+      <button class="footer__clear" id="clearCompleted">完了済みを削除</button>
+    </footer>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
